@@ -5,6 +5,7 @@ Add a paper: append a dict to PAPERS, run, commit. The home page "Latest"
 list is maintained by hand in index.html.
 """
 import html
+import json
 import pathlib
 import re
 import urllib.parse
@@ -103,6 +104,17 @@ def page(p):
     li = "https://www.linkedin.com/sharing/share-offsite/?url=" + q(url, safe="")
     bs = "https://bsky.app/intent/compose?text=" + q(f"{p['short']} {url}", safe="")
     paras = "\n".join(f"<p>{md(x)}</p>" for x in p["summary"])
+    ld = json.dumps({
+        "@context": "https://schema.org", "@type": "ScholarlyArticle",
+        "headline": p["title"], "alternativeHeadline": p["short"], "description": p["one"],
+        "datePublished": p["date"], "url": url, "mainEntityOfPage": url,
+        "sameAs": f"https://doi.org/{p['doi']}",
+        "identifier": {"@type": "PropertyValue", "propertyID": "DOI", "value": p["doi"]},
+        "isPartOf": {"@type": "Periodical", "name": p["journal"]},
+        "author": [{"@type": "Person", "name": n} for n in p["authors"].split(", ")],
+        "about": p["thread"], "image": f"{SITE}/images/{p.get('image', 'og.jpg')}",
+        "publisher": {"@type": "ResearchOrganization", "name": "von Kriegsheim Lab", "url": SITE + "/"},
+    }, ensure_ascii=False).replace("</", "<\\/")
     return f"""<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -111,6 +123,9 @@ def page(p):
 <title>{e(p['short'])} | von Kriegsheim Lab</title>
 <meta name="description" content="{e(p['one'])}">
 <link rel="canonical" href="{url}">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<meta name="author" content="von Kriegsheim Lab, University of Edinburgh">
+<script type="application/ld+json">{ld}</script>
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="von Kriegsheim Lab">
 <meta property="og:title" content="{e(p['short'])}">

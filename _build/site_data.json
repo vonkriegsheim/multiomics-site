@@ -1,0 +1,314 @@
+{
+ "pubs": [
+  [
+   "2026",
+   "Molidustat targets a synthetic lethal vulnerability in APC-mutant colorectal cancer through GSTP1 and PHD2 co-inhibition",
+   "eLife",
+   "10.7554/eLife.110991"
+  ],
+  [
+   "2026",
+   "Artificial intelligence-driven laser capture microdissection",
+   "Methods in Molecular Biology",
+   "10.1007/978-1-0716-5154-4_14"
+  ],
+  [
+   "2025",
+   "Overcoming preservation challenges to enable single-cell proteomics of fixed cells and tissue samples with retained proteome integrity",
+   "Journal of Proteome Research",
+   "10.1021/acs.jproteome.5c00268"
+  ],
+  [
+   "2025",
+   "Short-term aircraft noise stress induces a fundamental metabolic shift in heart proteome and metabolome that bears the hallmarks of cardiovascular disease",
+   "Science of the Total Environment",
+   "10.1016/j.scitotenv.2025.179484"
+  ],
+  [
+   "2025",
+   "Stromal lipid species dictate melanoma metastasis and tropism",
+   "Cancer Cell",
+   "10.1016/j.ccell.2025.04.001"
+  ],
+  [
+   "2025",
+   "An inherited mitochondrial DNA mutation remodels inflammatory cytokine responses in macrophages and in vivo in mice",
+   "Nature Communications",
+   "10.1038/s41467-025-65023-4"
+  ]
+ ],
+ "news": [
+  [
+   "2026-11-10",
+   "10 Nov 2026",
+   "A drug's hidden second target reveals a weak point in colorectal cancer",
+   "eLife",
+   "papers/molidustat-gstp1-phd2.html"
+  ],
+  [
+   "2025-06-19",
+   "19 Jun 2025",
+   "Single-cell proteomics from preserved cells and tissue",
+   "Journal of Proteome Research",
+   "papers/fixed-single-cell-proteomics.html"
+  ],
+  [
+   "2025-04-25",
+   "25 Apr 2025",
+   "Four days of aircraft noise shifts heart metabolism towards disease",
+   "Science of the Total Environment",
+   "papers/aircraft-noise-heart-metabolism.html"
+  ]
+ ],
+ "collab": [
+  [
+   "Edinburgh",
+   [
+    [
+     "Sarah Walmsley",
+     "Centre for Inflammation Research",
+     "https://inflammation-research.ed.ac.uk/research/research-groups/professor-sarah-walmsley"
+    ],
+    [
+     "Alejandro Brenes",
+     "Centre for Inflammation Research",
+     "https://ajbrenes.com"
+    ],
+    [
+     "Luke Boulter",
+     "Institute of Genetics and Cancer",
+     "https://institute-genetics-cancer.ed.ac.uk/research/research-groups-a-z/boulter-group"
+    ],
+    [
+     "Margaret Frame",
+     "CRUK Scotland Centre",
+     "https://edwebprofiles.ed.ac.uk/profile/margaret-frame"
+    ],
+    [
+     "Pleasantine Mill",
+     "MRC Human Genetics Unit",
+     "https://www.cilialab.co.uk"
+    ],
+    [
+     "Steve Pollard",
+     "Centre for Regenerative Medicine",
+     "https://regenerative-medicine.ed.ac.uk/research/steve-pollard"
+    ],
+    [
+     "Simon Wilkinson",
+     "Institute of Genetics and Cancer",
+     "https://institute-genetics-cancer.ed.ac.uk/research/research-groups-a-z/wilkinson-group"
+    ],
+    [
+     "Kevin Myant",
+     "Institute of Genetics and Cancer",
+     "https://institute-genetics-cancer.ed.ac.uk/research/research-groups-a-z/myant-group"
+    ],
+    [
+     "Liz Patton",
+     "MRC Human Genetics Unit",
+     "https://institute-genetics-cancer.ed.ac.uk/research/research-groups-a-z/patton-group"
+    ],
+    [
+     "Vincenzo D'Angiolella",
+     "Institute of Genetics and Cancer",
+     "https://institute-genetics-cancer.ed.ac.uk/research/research-groups-a-z/d-angiolella-group"
+    ],
+    [
+     "Asier Unciti-Broceta",
+     "Institute of Genetics and Cancer",
+     "https://institute-genetics-cancer.ed.ac.uk/research/research-groups-a-z/unciti-broceta-group"
+    ],
+    [
+     "Noor Gammoh",
+     "Institute of Genetics and Cancer",
+     "https://institute-genetics-cancer.ed.ac.uk/research/research-groups-a-z/gammoh-group"
+    ],
+    [
+     "Lesley Stark",
+     "Institute of Genetics and Cancer",
+     "https://institute-genetics-cancer.ed.ac.uk/research/research-groups-a-z/stark-group"
+    ],
+    [
+     "Val Brunton",
+     "Institute of Genetics and Cancer",
+     "https://edwebprofiles.ed.ac.uk/profile/val-brunton"
+    ],
+    [
+     "Andrew Jarman",
+     "Centre for Discovery Brain Sciences",
+     "https://discovery-brain-sciences.ed.ac.uk/our-staff/research-groups/andrew-jarman"
+    ]
+   ]
+  ],
+  [
+   "UK and Ireland",
+   [
+    [
+     "Chris Schofield",
+     "University of Oxford",
+     "https://schofield.chem.ox.ac.uk/"
+    ],
+    [
+     "Amaya Virós",
+     "CRUK Manchester Institute",
+     "https://www.cruk.manchester.ac.uk/research-group/skin-cancer-ageing/"
+    ],
+    [
+     "Luke O'Neill",
+     "Trinity College Dublin",
+     "https://www.tcd.ie/Biochemistry/research/oneill/"
+    ],
+    [
+     "Dylan Ryan",
+     "Trinity College Dublin",
+     "https://www.tcd.ie/research/profiles/?profile=ryand67"
+    ],
+    [
+     "Cormac Taylor",
+     "University College Dublin",
+     "https://people.ucd.ie/cormac.taylor"
+    ],
+    [
+     "Albert Smolenski",
+     "University College Dublin",
+     "https://people.ucd.ie/albert.smolenski"
+    ],
+    [
+     "Boris Kholodenko",
+     "Systems Biology Ireland, UCD",
+     "https://people.ucd.ie/boris.kholodenko"
+    ]
+   ]
+  ],
+  [
+   "International",
+   [
+    [
+     "Qing Zhang",
+     "UT Southwestern Medical Center, Dallas",
+     "https://labs.utsouthwestern.edu/zhang-qing-lab"
+    ],
+    [
+     "Christian Frezza",
+     "CECAD, University of Cologne",
+     "https://frezza.cecad-labs.uni-koeln.de/"
+    ],
+    [
+     "Andreas Daiber and Thomas Münzel",
+     "University Medical Center Mainz",
+     "https://www.unimedizin-mainz.de/kardiologie-1/startseite.html"
+    ],
+    [
+     "Alain Chariot",
+     "GIGA, University of Liège",
+     "https://www.gigamedicalchemistry.uliege.be/cms/c_4227926/en/gigamedchem"
+    ],
+    [
+     "Piero Crespo",
+     "IBBTEC, Santander",
+     "https://web.unican.es/ibbtec/en-us/about-ibbtec/team/members/member-detail?d=PieroCrespoLAB"
+    ],
+    [
+     "Lan Nguyen",
+     "SAiGENCI, Adelaide University",
+     "https://researchers.adelaide.edu.au/node/84256"
+    ]
+   ]
+  ]
+ ],
+ "alumni": [
+  [
+   "Abu Zaid Khan",
+   "PhD; now postdoc, Imperial College London"
+  ],
+  [
+   "Najib Abualetham",
+   "PhD, 2026"
+  ],
+  [
+   "Chiara Asselborn",
+   "PhD; now Programme Manager, CRUK Cancer Data Driven Detection programme, HDR UK",
+   "https://www.hdruk.ac.uk/people/chiara-asselborn/"
+  ],
+  [
+   "Agata Makar",
+   "Postdoctoral research associate"
+  ],
+  [
+   "Jimi Wills",
+   "Now software developer, Firefinch"
+  ],
+  [
+   "Alfonso Bolado",
+   "Now group leader, University of Cantabria",
+   "https://web.unican.es/portal-investigador/personal-investigador/detalle-investigador?i=47DEFE70404E8F46"
+  ],
+  [
+   "Javier Rodríguez",
+   "Now in the Calvo lab, IBBTEC, Santander"
+  ],
+  [
+   "Niall Quinn",
+   "Now at University College Dublin"
+  ]
+ ],
+ "team": [
+  [
+   "Jair Marques Junior",
+   "Lab manager"
+  ],
+  [
+   "Chartinun Chutoe",
+   "Postdoctoral research associate"
+  ],
+  [
+   "Maria Mateos Jimenez",
+   "Research staff"
+  ],
+  [
+   "Lucy Aitken",
+   "Research staff"
+  ],
+  [
+   "Haya Al Siyabi",
+   "PhD student"
+  ],
+  [
+   "Chinmayi Pednekar",
+   "PhD student"
+  ],
+  [
+   "Manal Alharbi",
+   "PhD student"
+  ],
+  [
+   "Albandari Alkhater",
+   "PhD student"
+  ],
+  [
+   "Adam Smith",
+   "PhD student"
+  ],
+  [
+   "Carrie Jennings",
+   "PhD student"
+  ],
+  [
+   "Yuqin Wang",
+   "PhD student"
+  ]
+ ],
+ "held": [
+  [
+   "2026-11-25",
+   "25 Nov 2026",
+   "How JMJD5 keeps PRMT6 in check, and why it matters in liver cancer",
+   "Cell Reports",
+   "papers/jmjd5-isy1-prmt6.html",
+   "2026",
+   "JMJD5 regulates metabolism by hydroxylating ISY1, and regulating the arginine methyltransferase PRMT6",
+   "10.1016/j.celrep.2026.118326"
+  ]
+ ]
+}
