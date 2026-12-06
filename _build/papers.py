@@ -17,6 +17,7 @@ LAB = {"von Kriegsheim A", "Khan ZA", "Chutoe C", "Marques Junior J", "Marques J
 PAPERS = [
     {
         "slug": "jmjd5-isy1-prmt6",
+        "draft": True,  # not yet on the Cell Reports website; publish when it is
         "date": "2026-11-25", "date_text": "25 November 2026",
         "journal": "Cell Reports", "doi": "10.1016/j.celrep.2026.118326",
         "title": "JMJD5 regulates metabolism by hydroxylating ISY1, and regulating the arginine methyltransferase PRMT6",
@@ -183,5 +184,7 @@ if __name__ == "__main__":
     out.mkdir(exist_ok=True)
     (out / "paper.css").write_text(CSS, encoding="utf-8")
     for p in PAPERS:
+        if p.get("draft"):
+            continue
         (out / f"{p['slug']}.html").write_text(page(p), encoding="utf-8")
         print("wrote", p["slug"])
