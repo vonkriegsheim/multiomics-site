@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>von Kriegsheim Lab</title>
+<meta name="description" content="The von Kriegsheim lab at the Institute of Genetics and Cancer, University of Edinburgh: multiomics, single-cell proteomics and cancer signalling.">
+<link rel="canonical" href="https://multiomics.co.uk/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="von Kriegsheim Lab">
+<meta property="og:title" content="von Kriegsheim Lab: multiomics for cancer biology">
+<meta property="og:description" content="Mass spectrometry of proteins, metabolites and lipids, from tissues to single cells, at the Institute of Genetics and Cancer, University of Edinburgh.">
+<meta property="og:url" content="https://multiomics.co.uk/">
+<meta property="og:image" content="https://multiomics.co.uk/images/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The von Kriegsheim lab and facility team on a roof terrace overlooking Edinburgh">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Alexander von Kriegsheim","jobTitle":"Group Leader","worksFor":{"@type":"Organization","name":"Institute of Genetics and Cancer, University of Edinburgh"},"url":"https://multiomics.co.uk/","email":"lab@multiomics.co.uk","sameAs":["https://orcid.org/0000-0002-4952-8573","https://www.research.ed.ac.uk/en/persons/alex-von-kriegsheim/","https://github.com/vonkriegsheim","https://www.linkedin.com/in/alexander-von-kriegsheim-7ba6303/"]}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@500;700&family=Red+Hat+Text:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday-academic: a research group's front door, calm and exact
+   IDEA a mass spectrum readout: the lab's work is reading molecules off peaks
+   PICTURE a full-width centroid spectrum in the title band, three tall peaks named proteins, metabolites, lipids
+   COLOUR oxford blue #0b1f4b band, white ground, magenta #e0115f for the named peaks and links; night #070f26
+   TYPE Red Hat Display 700 + Red Hat Text
+   LAYOUT laptop: title band with spectrum beneath; then two-column sections. phone: stacked, spectrum shorter */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#070f26);--ink:light-dark(#101828,#e8ecf5);--soft:light-dark(#4a5568,#a9b4c9);--rule:light-dark(#dde2ec,#1f2d52);--panel:light-dark(#f3f5fa,#0d1a3d);--ox:#0b1f4b;--mag:#e0115f;--link:light-dark(#b80d4e,#ff5c94)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Red Hat Text",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Red Hat Display",system-ui,sans-serif;letter-spacing:-.02em;line-height:1.1;text-wrap:balance;margin:0}
+h2{font-size:clamp(28px,3.4vw,38px);margin-bottom:18px}
+h3{font-size:19px;margin-bottom:6px}
+p{margin:0 0 14px;max-width:68ch}
+a{color:var(--link);text-underline-offset:3px}
+a:focus-visible{outline:3px solid var(--mag);outline-offset:3px;border-radius:3px}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding-block:clamp(36px,5vw,72px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.top{position:sticky;top:0;z-index:5;background:var(--ox);color:#fff;border-bottom:1px solid #1d3570}
+.top .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px 24px;padding:12px max(5vw,16px)}
+.brand{font:700 18px "Red Hat Display",sans-serif;color:#fff;text-decoration:none}
+nav{display:flex;flex-wrap:wrap;gap:4px 18px}
+nav a{color:#d5dcf0;text-decoration:none;font-size:15px;padding:6px 0}
+nav a:hover{color:#fff;text-decoration:underline}
+.hero{background:var(--ox);color:#fff;padding-bottom:0}
+.hero h1{font-size:clamp(38px,5.4vw,60px);max-width:16ch}
+.hero .lede{font-size:clamp(17px,1.6vw,20px);color:#d5dcf0;max-width:58ch;margin-top:18px}
+.hero .meta{color:#aab6d8;font-size:15px;margin-top:6px}
+.fig{position:relative;height:clamp(200px,28vw,320px);margin-top:28px}
+.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+.fig text{font:500 14px "Red Hat Text",sans-serif;paint-order:stroke;stroke:#0b1f4b;stroke-width:4px}
+.grid2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,64px)}
+.themes{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:18px;margin-top:8px}
+.theme{background:var(--panel);border:1px solid var(--rule);border-radius:10px;padding:20px}
+.theme p{font-size:16px;color:var(--soft);margin:0}
+.strip{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:28px}
+.strip img,.shot img,.grp img{display:block;width:100%;height:100%;object-fit:cover;border-radius:10px}
+.strip img{aspect-ratio:9/5}
+.shot{margin:0 0 16px}
+.shot img{aspect-ratio:9/4}
+figcaption{font-size:14px;margin-top:6px;color:var(--soft)}
+.fac figcaption{color:#aab6d8}
+.grp{margin:0 0 32px}
+.grp img{aspect-ratio:16/8;object-position:50% 70%}
+@media(max-width:600px){.strip{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.strip img:first-child{grid-column:1/-1}.grp img{aspect-ratio:4/3}}
+.news{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:16px}
+.card{display:flex;flex-direction:column;gap:6px;padding:18px 20px;border:1px solid var(--rule);border-radius:10px;background:var(--bg);text-decoration:none;color:var(--ink)}
+.card:hover{border-color:var(--mag)}
+.card time{font-size:14px;color:var(--soft);font-variant-numeric:tabular-nums}
+.card b{font:700 18px/1.25 "Red Hat Display",sans-serif}
+.card span{font-size:15px;color:var(--soft)}
+.card i{font-style:normal;font-size:14px;color:var(--link);margin-top:auto}
+.alt2{background:var(--panel);border-block:1px solid var(--rule)}
+.alt2 .theme{background:var(--bg)}
+.join{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:14px;margin-top:8px}
+.join div{border-top:3px solid var(--mag);padding-top:10px}
+.join p{font-size:16px;color:var(--soft);margin:0}
+.intl{font-size:clamp(18px,1.8vw,21px);max-width:60ch}
+.cg{margin-top:22px}
+.cg h3{color:var(--mag)}
+.collab{list-style:none;padding:0;margin:4px 0 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:0 28px}
+.collab li{padding:10px 0;border-bottom:1px solid var(--rule)}
+.collab a,.collab b{font-weight:700}
+.collab b{font-weight:700}
+.collab span{display:block;color:var(--soft);font-size:15px}
+.alt{background:var(--panel);border-block:1px solid var(--rule)}
+.pubs{list-style:none;padding:0;margin:0}
+.pubs li{display:grid;grid-template-columns:4.2em minmax(0,1fr);gap:14px;padding:14px 0;border-top:1px solid var(--rule)}
+.pubs li:last-child{border-bottom:1px solid var(--rule)}
+.yr{font:700 17px "Red Hat Display",sans-serif;color:var(--mag);font-variant-numeric:tabular-nums}
+.pubs .t{font-weight:500}
+.pubs .j{color:var(--soft);font-size:15px}
+.fac{background:var(--ox);color:#fff}
+.fac p{color:#d5dcf0}
+.fac a{color:#ff8fb6}
+.svc{list-style:none;padding:0;margin:0;display:grid;gap:10px}
+.svc li{padding:12px 16px;border:1px solid #2a4380;border-radius:8px;background:#102a61}
+.svc b{color:#fff}
+.lt li{background:var(--bg);border-color:var(--rule)}
+.lt b{color:var(--ink)}
+.btn{display:inline-block;margin-top:8px;padding:12px 20px;min-height:44px;border-radius:8px;background:var(--mag);color:#fff !important;text-decoration:none;font-weight:700}
+.btn:hover{background:#c00d51}
+.person{display:grid;grid-template-columns:auto minmax(0,1fr);gap:18px;align-items:start}
+.mono{width:72px;height:72px;border-radius:50%;background:var(--ox);color:#fff;display:grid;place-items:center;font:700 24px "Red Hat Display",sans-serif}
+.team{list-style:none;padding:0;margin:0 0 8px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:2px 24px}
+.team li{padding:6px 0;border-bottom:1px solid var(--rule)}
+.team span{display:block;color:var(--soft);font-size:14px}
+.links{display:flex;flex-wrap:wrap;gap:8px 10px}
+.links a{display:inline-block;padding:9px 14px;min-height:40px;border:1px solid var(--rule);border-radius:20px;text-decoration:none;font-size:15px;font-weight:500}
+.links a.li{background:#0a66c2;border-color:#0a66c2;color:#fff}
+.contact dl{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:8px 20px;margin:0}
+.contact dt{color:var(--soft)}
+.contact dd{margin:0}
+footer{border-top:1px solid var(--rule);color:var(--soft);font-size:14px}
+footer p{max-width:none;margin:0}
+@media(max-width:760px){.grid2{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){nav{gap:2px 14px}nav a{font-size:14px}.fig{height:190px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.pk{animation:none !important}}
+.pk{transform-origin:bottom;transform-box:fill-box;animation:rise .9s ease-out both}
+@keyframes rise{from{transform:scaleY(0)}to{transform:scaleY(1)}}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top">von Kriegsheim Lab</a>
+    <nav aria-label="Sections">
+      <a href="#latest">Latest</a>
+      <a href="#research">Research</a>
+      <a href="#methods">Methods</a>
+      <a href="#publications">Publications</a>
+      <a href="#facility">Mass spec facility</a>
+      <a href="#people">People</a>
+      <a href="#join">Join us</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<section class="band hero" id="top">
+  <div class="wrap">
+    <h1>Multiomics for cancer biology</h1>
+    <p class="lede">We use mass spectrometry to read proteins, metabolites and lipids, from whole tissues down to single cells, to find the weak points in cancer signalling networks.</p>
+    <p class="meta">Institute of Genetics and Cancer, University of Edinburgh</p>
+    <div class="fig" id="spec" role="img" aria-label="Stylised mass spectrum with three tall peaks labelled proteins, metabolites and lipids"><svg></svg></div>
+  </div>
+</section>
+
+<section class="band" id="latest">
+  <div class="wrap">
+    <h2>Latest</h2>
+    <div class="news" id="news"></div>
+  </div>
+</section>
+
+<section class="band alt2" id="research">
+  <div class="wrap">
+    <h2>Research</h2>
+    <p>Cancer cells rely on signalling networks that are robust but not invulnerable. We look for the weak points in those networks that could be exploited therapeutically, focusing on the events that start a cancer and the events that let it spread through the body.</p>
+    <p>We build the networks from interaction, expression, secretome and post-translational modification proteomics, then combine the data with mathematical modelling to generate testable hypotheses and explain cell behaviours that are not intuitive. We also collaborate with groups worldwide, across disciplines, that need accurate, quantitative mass spectrometry data.</p>
+    <div class="themes">
+      <div class="theme"><h3>Hydroxylation and tumour initiation</h3><p>How PHD, FIH and JMJD-family hydroxylases modify proteins beyond HIF, and how that rewires metabolism and opens drug vulnerabilities such as PHD2 and GSTP1 co-inhibition in colorectal cancer.</p></div>
+      <div class="theme"><h3>ISG15 and metastasis</h3><p>How modification by ISG15, a small ubiquitin-like protein, and its regulator USP18 promote tumour cell invasion and spread.</p></div>
+      <div class="theme"><h3>Single-cell and spatial proteomics</h3><p>Proteomes of individual cells and microdissected regions, including fixed clinical tissue, to see how cell states differ inside a tumour.</p></div>
+      <div class="theme"><h3>Microenvironment and metabolism</h3><p>Collaborative multiomics on how stroma, lipids and stress shape invasion, metastasis and cardiometabolic disease.</p></div>
+    </div>
+    <div class="strip">
+      <img src="images/microdissection.jpg" alt="A researcher preparing samples at a microscope workstation" loading="lazy">
+      <img src="images/sample-prep.jpg" alt="Loading a sample plate into an instrument" loading="lazy">
+      <img src="images/lab-work.jpg" alt="Setting up a liquid chromatography system" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<section class="band" id="methods">
+  <div class="wrap grid2">
+    <div>
+      <h2>Methods we develop</h2>
+      <p>Much of our work is building the tools to get reliable data from very small or difficult samples.</p>
+      <p><a href="https://github.com/vonkriegsheim/CASPA">CASPA</a>, our open-source pipeline for context-aware annotation of single-cell proteomics data, is available on GitHub.</p>
+    </div>
+    <ul class="svc lt">
+      <li><b>Single-cell proteomics</b>, including fixed cells and archived tissue</li>
+      <li><b>AI-guided laser capture microdissection</b> for spatially resolved samples</li>
+      <li><b>Interaction, PTM and secretome proteomics</b> combined with network modelling</li>
+      <li><b>Metabolomics and lipidomics</b> alongside proteomics on the same samples</li>
+    </ul>
+  </div>
+</section>
+
+<section class="band alt" id="publications">
+  <div class="wrap">
+    <h2>Selected publications</h2>
+    <ul class="pubs" id="pubs"></ul>
+    <p style="margin-top:18px">Full list on <a href="https://pubmed.ncbi.nlm.nih.gov/?term=von+Kriegsheim+A%5BAuthor%5D&amp;sort=date">PubMed</a>, <a href="https://orcid.org/0000-0002-4952-8573">ORCID</a> and <a href="https://www.research.ed.ac.uk/en/persons/alex-von-kriegsheim/">Edinburgh Research Explorer</a>.</p>
+  </div>
+</section>
+
+<section class="band" id="collaborators">
+  <div class="wrap">
+    <h2>Collaborators</h2>
+    <p class="intl">An international network: we work with groups in Scotland, England, Ireland, Germany, Belgium, Spain, the United States and Australia, who bring the chemistry, models and biology to our proteomics.</p>
+    <div id="collab"></div>
+  </div>
+</section>
+
+<section class="band fac" id="facility">
+  <div class="wrap grid2">
+    <div>
+      <h2>Mass spectrometry facility</h2>
+      <p>Alex von Kriegsheim is academic lead of the IGC Mass Spectrometry Facility, which offers proteomics, metabolomics and lipidomics to academic and industry researchers, including low-input and single-cell work.</p>
+      <p>Services, pricing and booking are handled by the facility itself.</p>
+      <a class="btn" href="https://institute-genetics-cancer.ed.ac.uk/facilities/mass-spectrometry">Visit the facility site</a>
+      <p style="margin-top:16px">Facility enquiries: mass-spec@igc.ed.ac.uk</p>
+    </div>
+    <div>
+    <figure class="shot"><img src="images/timstof.jpg" alt="Evosep One liquid chromatography coupled to a timsTOF SCP mass spectrometer" loading="lazy"><figcaption>Evosep One coupled to a timsTOF SCP for single-cell proteomics</figcaption></figure>
+    <ul class="svc">
+      <li><b>Proteomics</b>: bulk, single-cell, interaction and PTM</li>
+      <li><b>Metabolomics</b>: targeted and untargeted</li>
+      <li><b>Lipidomics</b></li>
+      <li><b>Multiomics</b> projects combining several of these, quoted on request</li>
+    </ul>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="people">
+  <div class="wrap">
+  <h2>People</h2>
+  <figure class="grp"><img src="images/group.jpg" alt="Group photo of the lab and facility team on a roof terrace overlooking Edinburgh" loading="lazy"><figcaption>The lab and facility team, 2026</figcaption></figure>
+  </div>
+  <div class="wrap grid2">
+    <div class="person">
+      <div class="mono" aria-hidden="true">AvK</div>
+      <div>
+        <h3>Dr Alexander von Kriegsheim</h3>
+        <p style="color:var(--soft)">Group leader; academic lead, IGC Mass Spectrometry Facility</p>
+        <p>Alex studied chemistry at the University of Konstanz, with a focus on analytical chemistry and protein mass spectrometry, and worked in glycobiology at Oxford before a PhD in cell signalling at the University of Glasgow. As a postdoc at the Beatson Institute he began combining quantitative mass spectrometry with mathematical modelling. In 2011 he started his own group at Systems Biology Ireland, University College Dublin, on a Science Foundation Ireland fellowship, and in 2015 moved to Edinburgh to lead a group and the mass spectrometry facility.</p>
+        <p class="links"><a class="li" data-linkedin href="#">LinkedIn</a><a href="https://orcid.org/0000-0002-4952-8573">ORCID</a><a href="https://github.com/vonkriegsheim">GitHub</a><a href="https://www.research.ed.ac.uk/en/persons/alex-von-kriegsheim/">Research Explorer</a><a href="https://institute-genetics-cancer.ed.ac.uk/research/research-groups-a-z/von-kriegsheim-group">IGC group page</a></p>
+      </div>
+    </div>
+    <div>
+      <h3>Team</h3>
+      <ul class="team" id="team"></ul>
+      <h3 style="margin-top:24px">Alumni</h3>
+      <ul class="team" id="alumni"></ul>
+
+    </div>
+  </div>
+</section>
+
+<section class="band alt" id="join">
+  <div class="wrap">
+    <h2>Join us</h2>
+    <p>We welcome people from all backgrounds. Write to lab@multiomics.co.uk with a CV and a few lines on what you would like to work on.</p>
+    <div class="join">
+      <div><h3>PhD students</h3><p>Projects in proteomics, single-cell methods and cancer signalling, usually through Edinburgh doctoral programmes or your own scholarship. Get in touch well before application deadlines.</p></div>
+      <div><h3>Postdocs</h3><p>We support fellowship applications from people with mass spectrometry, computational or cancer biology experience, and advertise funded posts here.</p></div>
+      <div><h3>Visitors and collaborators</h3><p>Scientists who want to learn our methods or bring a project that needs quantitative multiomics are welcome to discuss a visit.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band contact" id="contact">
+  <div class="wrap grid2">
+    <div>
+      <h2>Contact</h2>
+      <p>For questions about our research or collaborations, write to the lab. For facility services, please use the facility address.</p>
+    </div>
+    <dl>
+      <dt>Lab</dt><dd><a href="mailto:lab@multiomics.co.uk">lab@multiomics.co.uk</a></dd>
+      <dt>Follow</dt><dd><a data-linkedin href="#">LinkedIn</a> · <a href="https://github.com/vonkriegsheim">GitHub</a></dd>
+      <dt>Facility</dt><dd><a href="mailto:mass-spec@igc.ed.ac.uk">mass-spec@igc.ed.ac.uk</a></dd>
+      <dt>Address</dt><dd>Institute of Genetics and Cancer<br>University of Edinburgh<br>Western General Hospital, Crewe Road South<br>Edinburgh EH4 2XU</dd>
+    </dl>
+  </div>
+</section>
+
+<footer class="band" style="padding-block:24px">
+  <div class="wrap"><p>© <span id="yr">2026</span> von Kriegsheim Lab · <a data-linkedin href="#">LinkedIn</a> · <a href="https://orcid.org/0000-0002-4952-8573">ORCID</a> · <a href="https://github.com/vonkriegsheim">GitHub</a>. This is the group's own website; for official information see the <a href="https://institute-genetics-cancer.ed.ac.uk/research/research-groups-a-z/von-kriegsheim-group">IGC group page</a>.</p></div>
+</footer>
+
+<script>
+{
+const pubs=[
+  ["2026","JMJD5 regulates metabolism by hydroxylating ISY1, and regulating the arginine methyltransferase PRMT6","Cell Reports","10.1016/j.celrep.2026.118326"],
+  ["2026","Molidustat targets a synthetic lethal vulnerability in APC-mutant colorectal cancer through GSTP1 and PHD2 co-inhibition","eLife","10.7554/eLife.110991"],
+  ["2026","Artificial intelligence-driven laser capture microdissection","Methods in Molecular Biology","10.1007/978-1-0716-5154-4_14"],
+  ["2025","Overcoming preservation challenges to enable single-cell proteomics of fixed cells and tissue samples with retained proteome integrity","Journal of Proteome Research","10.1021/acs.jproteome.5c00268"],
+  ["2025","Short-term aircraft noise stress induces a fundamental metabolic shift in heart proteome and metabolome that bears the hallmarks of cardiovascular disease","Science of the Total Environment","10.1016/j.scitotenv.2025.179484"],
+  ["2025","Stromal lipid species dictate melanoma metastasis and tropism","Cancer Cell","10.1016/j.ccell.2025.04.001"],
+  ["2025","An inherited mitochondrial DNA mutation remodels inflammatory cytokine responses in macrophages and in vivo in mice","Nature Communications","10.1038/s41467-025-65023-4"]
+];
+const news=[
+  ["2026-11-25","25 Nov 2026","How JMJD5 keeps PRMT6 in check, and why it matters in liver cancer","Cell Reports","papers/jmjd5-isy1-prmt6.html"],
+  ["2026-11-10","10 Nov 2026","A drug's hidden second target reveals a weak point in colorectal cancer","eLife","papers/molidustat-gstp1-phd2.html"],
+  ["2025-06-19","19 Jun 2025","Single-cell proteomics from preserved cells and tissue","Journal of Proteome Research","papers/fixed-single-cell-proteomics.html"],
+  ["2025-04-25","25 Apr 2025","Four days of aircraft noise shifts heart metabolism towards disease","Science of the Total Environment","papers/aircraft-noise-heart-metabolism.html"]
+];
+const collab=[["Edinburgh", [["Sarah Walmsley", "Centre for Inflammation Research", "https://inflammation-research.ed.ac.uk/research/research-groups/professor-sarah-walmsley"], ["Alejandro Brenes", "Centre for Inflammation Research", "https://ajbrenes.com"], ["Luke Boulter", "Institute of Genetics and Cancer", "https://institute-genetics-cancer.ed.ac.uk/research/research-groups-a-z/boulter-group"], ["Margaret Frame", "CRUK Scotland Centre", "https://edwebprofiles.ed.ac.uk/profile/margaret-frame"], ["Pleasantine Mill", "MRC Human Genetics Unit", "https://www.cilialab.co.uk"], ["Steve Pollard", "Centre for Regenerative Medicine", "https://regenerative-medicine.ed.ac.uk/research/steve-pollard"], ["Simon Wilkinson", "Institute of Genetics and Cancer", "https://institute-genetics-cancer.ed.ac.uk/research/research-groups-a-z/wilkinson-group"], ["Kevin Myant", "Institute of Genetics and Cancer", "https://institute-genetics-cancer.ed.ac.uk/research/research-groups-a-z/myant-group"], ["Liz Patton", "MRC Human Genetics Unit", "https://institute-genetics-cancer.ed.ac.uk/research/research-groups-a-z/patton-group"], ["Vincenzo D'Angiolella", "Institute of Genetics and Cancer", "https://institute-genetics-cancer.ed.ac.uk/research/research-groups-a-z/d-angiolella-group"], ["Asier Unciti-Broceta", "Institute of Genetics and Cancer", "https://institute-genetics-cancer.ed.ac.uk/research/research-groups-a-z/unciti-broceta-group"], ["Noor Gammoh", "Institute of Genetics and Cancer", "https://institute-genetics-cancer.ed.ac.uk/research/research-groups-a-z/gammoh-group"], ["Lesley Stark", "Institute of Genetics and Cancer", "https://institute-genetics-cancer.ed.ac.uk/research/research-groups-a-z/stark-group"], ["Val Brunton", "Institute of Genetics and Cancer", "https://edwebprofiles.ed.ac.uk/profile/val-brunton"], ["Andrew Jarman", "Centre for Discovery Brain Sciences", "https://discovery-brain-sciences.ed.ac.uk/our-staff/research-groups/andrew-jarman"]]], ["UK and Ireland", [["Chris Schofield", "University of Oxford", "https://schofield.chem.ox.ac.uk/"], ["Amaya Virós", "CRUK Manchester Institute", "https://www.cruk.manchester.ac.uk/research-group/skin-cancer-ageing/"], ["Luke O'Neill", "Trinity College Dublin", "https://www.tcd.ie/Biochemistry/research/oneill/"], ["Dylan Ryan", "Trinity College Dublin", "https://www.tcd.ie/research/profiles/?profile=ryand67"], ["Cormac Taylor", "University College Dublin", "https://people.ucd.ie/cormac.taylor"], ["Albert Smolenski", "University College Dublin", "https://people.ucd.ie/albert.smolenski"], ["Boris Kholodenko", "Systems Biology Ireland, UCD", "https://people.ucd.ie/boris.kholodenko"]]], ["International", [["Qing Zhang", "UT Southwestern Medical Center, Dallas", "https://labs.utsouthwestern.edu/zhang-qing-lab"], ["Christian Frezza", "CECAD, University of Cologne", "https://frezza.cecad-labs.uni-koeln.de/"], ["Andreas Daiber and Thomas Münzel", "University Medical Center Mainz", "https://www.unimedizin-mainz.de/kardiologie-1/startseite.html"], ["Alain Chariot", "GIGA, University of Liège", "https://www.gigamedicalchemistry.uliege.be/cms/c_4227926/en/gigamedchem"], ["Piero Crespo", "IBBTEC, Santander", "https://web.unican.es/ibbtec/en-us/about-ibbtec/team/members/member-detail?d=PieroCrespoLAB"], ["Lan Nguyen", "SAiGENCI, Adelaide University", "https://researchers.adelaide.edu.au/node/84256"]]]];
+const alumni=[["Abu Zaid Khan","PhD; now postdoc, Imperial College London"],["Najib Abualetham","PhD, 2026"],["Chiara Asselborn","PhD; now Programme Manager, CRUK Cancer Data Driven Detection programme, HDR UK","https://www.hdruk.ac.uk/people/chiara-asselborn/"],["Agata Makar","Postdoctoral research associate"],["Jimi Wills","Now software developer, Firefinch"],["Alfonso Bolado","Now group leader, University of Cantabria","https://web.unican.es/portal-investigador/personal-investigador/detalle-investigador?i=47DEFE70404E8F46"],["Javier Rodríguez","Now in the Calvo lab, IBBTEC, Santander"],["Niall Quinn","Now at University College Dublin"]];
+const LINKEDIN="https://www.linkedin.com/in/alexander-von-kriegsheim-7ba6303/";
+for(const a of document.querySelectorAll("[data-linkedin]")){if(LINKEDIN)a.href=LINKEDIN;else a.remove()}
+const team=[["Jair Marques Junior","Lab manager"],["Chartinun Chutoe","Postdoctoral research associate"],["Maria Mateos Jimenez","Research staff"],["Lucy Aitken","Research staff"],["Haya Al Siyabi","PhD student"],["Chinmayi Pednekar","PhD student"],["Manal Alharbi","PhD student"],["Albandari Alkhater","PhD student"],["Adam Smith","PhD student"],["Carrie Jennings","PhD student"],["Yuqin Wang","PhD student"]];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+document.getElementById("pubs").innerHTML=pubs.map(([y,t,j,d])=>`<li><span class="yr">${esc(y)}</span><div><a class="t" href="https://doi.org/${esc(d)}">${esc(t)}</a><div class="j">${esc(j)}</div></div></li>`).join("");
+document.getElementById("news").innerHTML=news.map(([d,dt,t,j,u])=>`<a class="card" href="${esc(u)}"><time datetime="${esc(d)}">${esc(dt)}</time><b>${esc(t)}</b><span>${esc(j)}</span><i>Paper explained</i></a>`).join("");
+document.getElementById("collab").innerHTML=collab.map(([g,l])=>`<div class="cg"><h3>${esc(g)}</h3><ul class="collab">${l.map(([n,o,u])=>`<li><a href="${esc(u)}">${esc(n)}</a><span>${esc(o)}</span></li>`).join("")}</ul></div>`).join("");
+document.getElementById("team").innerHTML=team.map(([n,r])=>`<li>${esc(n)}<span>${esc(r)}</span></li>`).join("");
+document.getElementById("alumni").innerHTML=alumni.map(([n,r,u])=>`<li>${u?`<a href="${esc(u)}">${esc(n)}</a>`:esc(n)}<span>${esc(r)}</span></li>`).join("");
+document.getElementById("yr").textContent=new Date().getFullYear();
+
+const box=document.getElementById("spec"),svg=box.querySelector("svg");
+let seed=7;const rnd=()=>(seed=seed*16807%2147483647)/2147483647;
+const peaks=[];
+for(let i=0;i<90;i++){const x=.03+rnd()*.94;peaks.push({x,h:.04+rnd()**3*.45})}
+const named=[{x:.2,h:.78,n:"Proteins"},{x:.53,h:.95,n:"Metabolites"},{x:.81,h:.66,n:"Lipids"}];
+named.forEach(p=>{peaks.push({x:p.x-.012,h:p.h*.42},{x:p.x+.013,h:p.h*.2})});
+const draw=()=>{
+  const W=box.clientWidth,H=box.clientHeight,top=34,base=H-26,span=base-top;
+  const line=(p,c,w,cls,i)=>`<line class="${cls}" style="animation-delay:${(i%30)*18}ms" x1="${(p.x*W).toFixed(1)}" x2="${(p.x*W).toFixed(1)}" y1="${base}" y2="${(base-p.h*span).toFixed(1)}" stroke="${c}" stroke-width="${w}"/>`;
+  let s=`<line x1="0" x2="${W}" y1="${base}" y2="${base}" stroke="#3a548f" stroke-width="1"/>`;
+  const step=W<520?400:200;
+  for(let m=200;m<=1800;m+=step){const x=(m-100)/1900*W;s+=`<line x1="${x}" x2="${x}" y1="${base}" y2="${base+5}" stroke="#3a548f"/><text x="${x}" y="${base+20}" fill="#8f9ec7" text-anchor="middle" style="font-size:13px">${m}</text>`}
+  s+=peaks.map((p,i)=>line(p,"#9fb0dc",1.4,"pk",i)).join("");
+  s+=named.map((p,i)=>line(p,"#e0115f",3,"pk",i)).join("");
+  s+=named.map(p=>`<text x="${p.x*W}" y="${base-p.h*span-10}" fill="#ffffff" text-anchor="middle">${p.n}</text>`).join("");
+  s+=`<text x="${W}" y="${base+20}" fill="#8f9ec7" text-anchor="end" style="font-size:13px">m/z</text>`;
+  svg.innerHTML=s;
+};
+const ro=new ResizeObserver(draw);ro.observe(box);
+}
+</script>
+</body>
+</html>
