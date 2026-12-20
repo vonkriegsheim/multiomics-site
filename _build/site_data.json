@@ -217,72 +217,6 @@
    ]
   ]
  ],
- "alumni": [
-  [
-   "Abu Zaid Khan",
-   "PhD; now postdoc, Imperial College London"
-  ],
-  [
-   "Najib Abualetham",
-   "PhD, 2026"
-  ],
-  [
-   "Chiara Asselborn",
-   "PhD; now Programme Manager, CRUK Cancer Data Driven Detection programme, HDR UK",
-   "https://www.hdruk.ac.uk/people/chiara-asselborn/"
-  ],
-  [
-   "Agata Makar",
-   "Postdoc; now Research Fellow, Dana-Farber Cancer Institute / Harvard Medical School"
-  ],
-  [
-   "Jimi Wills",
-   "Now software developer, Firefinch"
-  ],
-  [
-   "Alfonso Bolado",
-   "Now group leader, University of Cantabria",
-   "https://web.unican.es/portal-investigador/personal-investigador/detalle-investigador?i=47DEFE70404E8F46"
-  ],
-  [
-   "Javier Rodríguez",
-   "Now in the Calvo lab, IBBTEC, Santander"
-  ],
-  [
-   "Niall Quinn",
-   "Now at University College Dublin"
-  ]
- ],
- "team": [
-  [
-   "Jair Marques Junior",
-   "Lab manager"
-  ],
-  [
-   "Chartinun Chutoe",
-   "Postdoctoral research associate"
-  ],
-  [
-   "Maria Mateos Jimenez",
-   "Research staff"
-  ],
-  [
-   "Lucy Aitken",
-   "Research staff"
-  ]
- ],
- "held": [
-  [
-   "2026-11-25",
-   "25 Nov 2026",
-   "How JMJD5 keeps PRMT6 in check, and why it matters in liver cancer",
-   "Cell Reports",
-   "papers/jmjd5-isy1-prmt6.html",
-   "2026",
-   "JMJD5 regulates metabolism by hydroxylating ISY1, and regulating the arginine methyltransferase PRMT6",
-   "10.1016/j.celrep.2026.118326"
-  ]
- ],
  "profiles": [
   {
    "name": "Haya Al Siyabi",
@@ -364,5 +298,71 @@
    "work": "I study how the tumour microenvironment influences immune cells in triple-negative breast cancer, to better understand why some patients respond to treatment while others do not.",
    "links": []
   }
+ ],
+ "alumni": [
+  [
+   "Abu Zaid Khan",
+   "PhD; now postdoc, Imperial College London"
+  ],
+  [
+   "Najib Abualetham",
+   "PhD, 2026"
+  ],
+  [
+   "Chiara Asselborn",
+   "PhD; now Programme Manager, CRUK Cancer Data Driven Detection programme, HDR UK",
+   "https://www.hdruk.ac.uk/people/chiara-asselborn/"
+  ],
+  [
+   "Agata Makar",
+   "Postdoc; now Research Fellow, Dana-Farber Cancer Institute / Harvard Medical School"
+  ],
+  [
+   "Jimi Wills",
+   "Now software developer, Firefinch"
+  ],
+  [
+   "Alfonso Bolado",
+   "Now group leader, University of Cantabria",
+   "https://web.unican.es/portal-investigador/personal-investigador/detalle-investigador?i=47DEFE70404E8F46"
+  ],
+  [
+   "Javier Rodríguez",
+   "Now in the Calvo lab, IBBTEC, Santander"
+  ],
+  [
+   "Niall Quinn",
+   "Now at University College Dublin"
+  ]
+ ],
+ "team": [
+  [
+   "Jair Marques Junior",
+   "Lab manager"
+  ],
+  [
+   "Chartinun Chutoe",
+   "Postdoctoral research associate"
+  ],
+  [
+   "Maria Mateos Jimenez",
+   "Research staff"
+  ],
+  [
+   "Lucy Aitken",
+   "Research staff"
+  ]
+ ],
+ "held": [
+  [
+   "2026-11-25",
+   "25 Nov 2026",
+   "How JMJD5 keeps PRMT6 in check, and why it matters in liver cancer",
+   "Cell Reports",
+   "papers/jmjd5-isy1-prmt6.html",
+   "2026",
+   "JMJD5 regulates metabolism by hydroxylating ISY1, and regulating the arginine methyltransferase PRMT6",
+   "10.1016/j.celrep.2026.118326"
+  ]
  ]
 }
