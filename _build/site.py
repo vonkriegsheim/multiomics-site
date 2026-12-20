@@ -39,6 +39,19 @@ def people(d):
     return "".join(out)
 
 
+def profiles(d):
+    out = []
+    for p in d:
+        initials = "".join(w[0] for w in p["name"].split())
+        pic = (f'<img src="{e(p["photo"])}" width="400" height="400" alt="{e(p["name"])}" loading="lazy">' if p["photo"]
+               else f'<div class="mono" aria-hidden="true">{e(initials)}</div>')
+        links = "".join(f'<a href="{e(u)}" aria-label="{e(p["name"])} on {e(t)}">{e(t)}</a>' for t, u in p["links"])
+        out.append(f'<li>{pic}<div><h4>{e(p["name"])}</h4><p class="role">{e(p["role"])}</p>'
+                   f'<p>{e(p["work"])}</p><p class="bio">{e(p["about"])}</p>'
+                   + (f'<p class="pl">{links}</p>' if links else "") + "</div></li>")
+    return "".join(out)
+
+
 def collab(d):
     return "".join(
         f'<div class="cg"><h3>{e(g)}</h3><ul class="collab">'
@@ -50,7 +63,7 @@ def main():
     data = json.loads((ROOT / "_build" / "site_data.json").read_text(encoding="utf-8"))
     idx = ROOT / "index.html"
     s = idx.read_text(encoding="utf-8")
-    parts = {"news": news(data["news"]), "pubs": pubs(data["pubs"]), "team": people(data["team"]),
+    parts = {"news": news(data["news"]), "pubs": pubs(data["pubs"]), "team": people(data["team"]), "profiles": profiles(data["profiles"]),
              "alumni": people(data["alumni"]), "collab": collab(data["collab"])}
     for k, v in parts.items():
         s, n = re.subn(rf"(<!--gen:{k}-->).*?(<!--/gen:{k}-->)", lambda m: m.group(1) + v + m.group(2), s, flags=re.S)

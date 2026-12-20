@@ -269,34 +269,6 @@
   [
    "Lucy Aitken",
    "Research staff"
-  ],
-  [
-   "Haya Al Siyabi",
-   "PhD student"
-  ],
-  [
-   "Chinmayi Pednekar",
-   "PhD student"
-  ],
-  [
-   "Manal Alharbi",
-   "PhD student"
-  ],
-  [
-   "Albandari Alkhater",
-   "PhD student"
-  ],
-  [
-   "Adam Smith",
-   "PhD student"
-  ],
-  [
-   "Carrie Jennings",
-   "PhD student"
-  ],
-  [
-   "Yuqin Wang",
-   "PhD student"
   ]
  ],
  "held": [
@@ -310,5 +282,87 @@
    "JMJD5 regulates metabolism by hydroxylating ISY1, and regulating the arginine methyltransferase PRMT6",
    "10.1016/j.celrep.2026.118326"
   ]
+ ],
+ "profiles": [
+  {
+   "name": "Haya Al Siyabi",
+   "role": "PhD student",
+   "photo": "images/team/haya-al-siyabi.jpg",
+   "about": "I studied Biomedical Sciences at the University of Strathclyde, followed by an MScR at the University of Edinburgh. My master's research inspired me to continue as a research assistant before securing EASTBIO funding for my PhD.",
+   "work": "I study how liver cancer cells alter the way they produce energy and process nutrients. By combining systems biology with laboratory experiments, I aim to uncover how these changes contribute to cancer cell growth and survival.",
+   "links": [
+    [
+     "LinkedIn",
+     "https://www.linkedin.com/in/haya-a-ba941719a"
+    ]
+   ]
+  },
+  {
+   "name": "Chinmayi Pednekar",
+   "role": "PhD student",
+   "photo": "images/team/chinmayi-pednekar.jpg",
+   "about": "I'm from India and came to Edinburgh for the Masters by Research programme. I then worked as a technician in the mass spec facility for two years before starting my PhD in the same lab.",
+   "work": "I study how the loss of a protein, JMJD5, alters metabolic pathways in liver cancer, what causes this, and when it happens as the disease develops.",
+   "links": [
+    [
+     "LinkedIn",
+     "https://www.linkedin.com/in/chinmayi-pednekar"
+    ],
+    [
+     "ORCID",
+     "https://orcid.org/0000-0002-0044-8548"
+    ]
+   ]
+  },
+  {
+   "name": "Manal Alharbi",
+   "role": "PhD student",
+   "photo": "",
+   "about": "I trained in Medical Laboratory Technology in Saudi Arabia and completed an MSc in Medical Genetics and Genomics at the University of Glasgow. I worked as a lecturer at Taibah University before starting my PhD, and joined the lab to help improve early detection of ovarian cancer.",
+   "work": "I study the proteins in ovarian cancer tissue to find markers that could one day be measured in a simple blood test, helping doctors detect the disease earlier.",
+   "links": []
+  },
+  {
+   "name": "Albandari Alkhater",
+   "role": "PhD student",
+   "photo": "images/team/albandari-alkhater.jpg",
+   "about": "A curious human. Originally from Qatar, my research has spanned everything from seawater bacteria and marine sponges to mice and human cancer cells. In Scotland I get to approach each tumour as a new puzzle to solve.",
+   "work": "What makes a perfectly healthy cell lose its identity and head down the path towards cancer? I map thousands of proteins to investigate the clues that healthy pancreatic cells leave behind as they begin that journey.",
+   "links": [
+    [
+     "LinkedIn",
+     "https://www.linkedin.com/in/albandari-alkhater-627594198"
+    ]
+   ]
+  },
+  {
+   "name": "Adam Smith",
+   "role": "PhD student",
+   "photo": "images/team/adam-smith.jpg",
+   "about": "I studied chemistry at the University of Birmingham before working as a medicinal chemist at Evotec and the Oxford Drug Discovery Institute, University of Oxford. I joined the group in 2024.",
+   "work": "I am using chemical tools to better understand cancer drugs and their protein targets in cells.",
+   "links": [
+    [
+     "LinkedIn",
+     "https://uk.linkedin.com/in/adam-smith2"
+    ]
+   ]
+  },
+  {
+   "name": "Carrie Jennings",
+   "role": "PhD student",
+   "photo": "images/team/carrie-jennings.jpg",
+   "about": "I obtained an MChem from the University of Oxford, with a 9-month placement in Professor Angela Russell's laboratory making and testing PROTACs for target deconvolution. I joined the group in 2025 for a PhD in Medicinal Chemistry, co-supervised by Asier Unciti-Broceta.",
+   "work": "I am developing novel drugs designed to enhance the immune system to make immunotherapy work better in cancer treatment.",
+   "links": []
+  },
+  {
+   "name": "Yuqin Wang",
+   "role": "PhD student",
+   "photo": "images/team/yuqin-wang.jpg",
+   "about": "I was born in Kunming, China, and studied Clinical Medicine at Fujian Medical University, then an MSc in Cancer Therapeutics at Queen Mary University of London. Working as a pathologist in a specialist cancer hospital in China sparked my interest in cancer research.",
+   "work": "I study how the tumour microenvironment influences immune cells in triple-negative breast cancer, to better understand why some patients respond to treatment while others do not.",
+   "links": []
+  }
  ]
 }
