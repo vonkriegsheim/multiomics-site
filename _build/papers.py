@@ -18,17 +18,23 @@ LAB = {"von Kriegsheim A", "Khan ZA", "Chutoe C", "Marques Junior J", "Marques J
 PAPERS = [
     {
         "slug": "jmjd5-isy1-prmt6",
-        "draft": True,  # not yet on the Cell Reports website; publish when it is
-        "date": "2026-11-25", "date_text": "25 November 2026",
+        "date": "2026-12-22", "date_text": "22 December 2026",
         "journal": "Cell Reports", "doi": "10.1016/j.celrep.2026.118326",
         "title": "JMJD5 regulates metabolism by hydroxylating ISY1, and regulating the arginine methyltransferase PRMT6",
-        "short": "How JMJD5 keeps PRMT6 in check, and why it matters in liver cancer",
-        "one": "An oxygen-sensing enzyme, JMJD5, tags a splicing protein that in turn restrains PRMT6, and losing that brake rewires metabolism in liver cancer.",
+        "short": "How JMJD5 changes histones without being a histone demethylase",
+        "one": "JMJD5 was first described as a histone demethylase, but later evidence pointed elsewhere. We found that it can act one step removed, by hydroxylating a protein called ISY1 that keeps the methyltransferase PRMT6 in check.",
+        "image": "jmjd5-isy1-oxygen.png",
+        "figure": {
+            "alt": "Mass spectrum of an ISY1 peptide after incubation with JMJD5. A small cluster of peaks near 3,545 Da is the unmodified peptide; a much larger cluster 15.99 Da heavier is the hydroxylated form. Below, the pathway from JMJD5 to ISY1, PRMT6 and histone methylation.",
+            "caption": "After an hour with purified JMJD5, most of the ISY1 peptide has gained one oxygen atom. Data from Figure 3G of the paper.",
+        },
         "summary": [
-            "Cells sense their own metabolic state partly through enzymes that need oxygen and the metabolite 2-oxoglutarate to work. One of them, JMJD5, is reduced in hepatocellular carcinoma, where low levels go with poorer survival, but what JMJD5 actually does has been debated.",
-            "We found that JMJD5 adds a hydroxyl group to a single arginine on ISY1, a component of the RNA-splicing machinery. [Chris Schofield's group](https://schofield.chem.ox.ac.uk/) at the Chemistry Research Laboratory, University of Oxford, confirmed the site with a gold-standard in vitro hydroxylation assay. Hydroxylated ISY1 binds the methyltransferase PRMT6 and holds back its activity. When JMJD5 is lost, PRMT6 is released, and deleting PRMT6 reversed most of the protein, arginine-methylation and histone changes that followed JMJD5 loss.",
-            "In a genetically engineered mouse model of liver cancer, studied with [Luke Boulter's group](https://institute-genetics-cancer.ed.ac.uk/research/research-groups-a-z/boulter-group) at the IGC, losing Jmjd5 suppressed tumour growth and rewired one-carbon, amino acid and lipid metabolism, matching what we saw in human cells. The JMJD5-ISY1-PRMT6 axis helps resolve conflicting reports about JMJD5 and points to PRMT6 as a candidate drug target in cancers with low JMJD5.",
-            "The paper is the core of first author Abu Zaid Khan's PhD, co-supervised by Luke Boulter.",
+            "JMJD5, also called KDM8, has been a puzzle for more than fifteen years. It was first reported to remove methyl groups from histones, the proteins that package DNA, and cells without it do show altered histone methylation. But its structure and chemistry place it among the enzymes that add oxygen to proteins, not those that demethylate them. So how does it affect histones?",
+            "To find out what JMJD5 acts on, we trapped it in cells while it was bound to its targets and identified them by mass spectrometry. One protein stood out: ISY1, part of the RNA-splicing machinery. JMJD5 adds a single oxygen atom to one arginine, the third amino acid of ISY1. Earlier candidates had been modified in the test tube but not confirmed in cells. We found this mark on the cells' own ISY1, and it dropped when JMJD5 was removed. To our knowledge, that makes ISY1 the first physiological substrate identified for JMJD5.",
+            "It also led us to a signalling pathway. Once hydroxylated, ISY1 binds PRMT6, an enzyme that methylates arginines, including one on histone H3. Without JMJD5 that interaction is lost and arginine methylation rises. Deleting PRMT6 as well reversed the rise, along with about half of the protein changes and part of the change in several histone marks, including H3K36me2, the mark JMJD5 was first thought to remove. JMJD5 can therefore influence histones indirectly, through PRMT6.",
+            "Two collaborations were central to this. With [Chris Schofield's group](https://schofield.chem.ox.ac.uk/) in Oxford, we showed in vitro that purified JMJD5 hydroxylates ISY1 directly, at exactly that arginine. With [Luke Boulter's group](https://institute-genetics-cancer.ed.ac.uk/research/research-groups-a-z/boulter-group) here at the Institute of Genetics and Cancer, we took the question into the mouse liver. In a fast-growing liver cancer model, losing Jmjd5 raised arginine methylation and rewired one-carbon, amino acid and lipid metabolism, much as in human cells.",
+            "Tumours without Jmjd5 also grew less. That was unexpected, because in patients low JMJD5 goes with poorer survival, and a slower-growing model will be needed to understand the difference. We also still need to work out exactly how ISY1 restrains PRMT6, and whether liver cancers with low JMJD5 are sensitive to PRMT6 inhibitors.",
+            "Abu Zaid Khan and Chartinun Chutoe are joint first authors. The work formed the core of Abu Zaid's PhD, funded by the Melville Trust for the Care and Cure of Cancer and co-supervised by Luke Boulter.",
         ],
         "authors": "Khan ZA, Chutoe C, Marques Junior J, Jarman EJ, Gradinaru A, Tumber A, Salah E, Lee M, Al Siyabi H, Gautier P, Pednekar C, Wheeler A, Schofield CJ, Boulter L, von Kriegsheim A",
         "thread": "Hydroxylation and tumour initiation",
@@ -104,6 +110,9 @@ def page(p):
     li = "https://www.linkedin.com/sharing/share-offsite/?url=" + q(url, safe="")
     bs = "https://bsky.app/intent/compose?text=" + q(f"{p['short']} {url}", safe="")
     paras = "\n".join(f"<p>{md(x)}</p>" for x in p["summary"])
+    fig = p.get("figure")
+    figure = (f'<figure><img src="../images/{p["image"]}" width="1200" height="630" alt="{e(fig["alt"])}">'
+              f'<figcaption>{e(fig["caption"])}</figcaption></figure>\n') if fig else ""
     ld = json.dumps({
         "@context": "https://schema.org", "@type": "ScholarlyArticle",
         "headline": p["title"], "alternativeHeadline": p["short"], "description": p["one"],
@@ -145,7 +154,7 @@ def page(p):
 <p class="meta"><time datetime="{p['date']}">{e(p['date_text'])}</time> · {e(p['journal'])} · {e(p['thread'])}</p>
 <h1>{e(p['short'])}</h1>
 <p class="one">{e(p['one'])}</p>
-<h2>Paper explained</h2>
+{figure}<h2>Paper explained</h2>
 {paras}
 <div class="ref">
 <p class="t">{e(p['title'])}</p>
@@ -182,6 +191,9 @@ h1{font-size:clamp(30px,4.4vw,44px);margin:8px 0 16px}
 h2{font-size:22px;margin:32px 0 10px}
 .meta{color:var(--soft);font-size:15px;margin:0}
 .one{font-size:20px;line-height:1.5;border-left:4px solid var(--mag);padding-left:16px}
+figure{margin:28px 0}
+figure img{display:block;width:100%;height:auto;border:1px solid var(--rule);border-radius:10px}
+figcaption{color:var(--soft);font-size:14px;margin-top:8px}
 .ref{background:var(--panel);border:1px solid var(--rule);border-radius:10px;padding:18px 20px;margin-top:28px;font-size:15px}
 .ref p{margin:0 0 8px}
 .ref .t{font-weight:700;font-size:16px}
